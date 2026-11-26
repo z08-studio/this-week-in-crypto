@@ -10,7 +10,7 @@ Each issue includes concise introductions and links to original sources, helping
 
 ## Latest issue
 
-[This Week in Crypto #01](https://thatweekincrypto.substack.com/p/this-week-in-crypto-01) · [Markdown archive](archive/2026/2026-11-05-issue-01.md)
+[This Week in Crypto #04](https://thatweekincrypto.substack.com/p/this-week-in-crypto-04) · [Markdown archive](archive/2026/2026-11-26-issue-04.md)
 
 ## Suggest content
 
