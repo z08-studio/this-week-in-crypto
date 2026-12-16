@@ -8,10 +8,6 @@ Each issue includes concise introductions and links to original sources, helping
 
 [Subscribe on Substack](https://thatweekincrypto.substack.com/) to receive the latest issue in your inbox.
 
-## Latest issue
-
-[This Week in Crypto #04](https://thatweekincrypto.substack.com/p/this-week-in-crypto-04) · [Markdown archive](archive/2026/2026-11-26-issue-04.md)
-
 ## Suggest content
 
 Found a useful project, research report, governance discussion, or important development?
