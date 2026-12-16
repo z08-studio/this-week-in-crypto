@@ -1,10 +1,10 @@
 # Branding
 
-The emerald folded C and matching editorial masthead were generated with the built-in imagegen tool on 2026-10-30. They extend the newsletter family's folded-letter style with a distinct Crypto identity.
+The emerald folded C and the original editorial masthead were generated with the built-in imagegen tool on 2026-10-30.
 
 - [Avatar master](../assets/avatar.png): preserve the native PNG as the publication logo.
-- [README masthead](../assets/banner.png): the matching wide banner, with Thursday cadence.
-- Palette: emerald, evergreen and warm ivory. Keep the title and fold legible at small sizes.
+- The [editable SVG](../assets/banner.svg) embeds the emerald folded C and sets the title and Thursday schedule in white Helvetica Neue Bold on black.
+- The [README masthead](../assets/banner.png) is the 2000 × 500 PNG export for GitHub.
 
 ## Logo prompt
 
@@ -19,7 +19,7 @@ Text: no words or extra letters; only the C monogram.
 Constraints: one finished logo on a plain square background, no presentation grid or alternatives. No coin, currency symbol, token badge, chain-link icon, market chart, arrow, decorative objects, mockup, watermark, border or heavy drop shadow. Render a high quality square brand master.
 ```
 
-## Masthead prompt
+## Original masthead prompt
 
 The avatar master was supplied as the exact logo reference.
 
